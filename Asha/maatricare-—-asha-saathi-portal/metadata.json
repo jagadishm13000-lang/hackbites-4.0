@@ -1,0 +1,8 @@
+{
+  "name": "MaatriCare — ASHA Saathi Portal",
+  "description": "Field-work maternal healthcare portal for ASHA workers within the MaatriCare platform, featuring risk-prioritized patient triage, guided EPDS screening, smart visit scheduling, escalation management, offline-capable sync, and verified government scheme resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
