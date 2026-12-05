@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Maternal — 3D Pregnancy & Ultrasound Dashboard",
+  "description": "Interactive pregnancy monitoring dashboard featuring AI-assisted ultrasound report extraction, plain-language explanations, clinical growth tracking, and an interactive 3D fetal development visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

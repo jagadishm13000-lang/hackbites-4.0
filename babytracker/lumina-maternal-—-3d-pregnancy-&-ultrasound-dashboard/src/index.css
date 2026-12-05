@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #221a20;
+    background-color: #fdf1f0;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Luminous warm peach-pink-lilac ambient canvas */
+.canvas-gradient-bg {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(255, 224, 212, 0.72) 0%, transparent 45%),
+    radial-gradient(circle at 92% 14%, rgba(246, 206, 232, 0.68) 0%, transparent 46%),
+    radial-gradient(circle at 52% 92%, rgba(253, 216, 228, 0.62) 0%, transparent 52%),
+    linear-gradient(155deg, #fdf3ef 0%, #fce8ee 52%, #f7e4f2 100%);
+}
+
+/* Frosted glass card inspired by soft pastel Dribbble pregnancy trackers */
+.glass-surface {
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 12px 32px -16px rgba(176, 86, 118, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.glass-subtle {
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+}
+
+/* Diagonal hatched unfilled track for the pregnancy progress bar */
+.progress-track-hatched {
+  background-color: rgba(244, 226, 234, 0.7);
+  background-image: repeating-linear-gradient(
+    -55deg,
+    rgba(220, 178, 196, 0.38),
+    rgba(220, 178, 196, 0.38) 3px,
+    transparent 3px,
+    transparent 8px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Soft minimal scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(214, 148, 172, 0.38);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 148, 172, 0.6);
+}
