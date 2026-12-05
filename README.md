@@ -1,4 +1,4 @@
-# 🌸 MaatriCare
+# 🌸 MaatruCare
 ### Digital Pregnancy Monitoring & Maternal Healthcare Support System
 
 **An intelligent maternal healthcare platform designed to empower ASHA workers and improve pregnancy care coordination.**
