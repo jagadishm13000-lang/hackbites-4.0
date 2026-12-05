@@ -1,0 +1,6 @@
+{
+  "name": "Hackbites 4.0",
+  "description": "Web application container for the hackbites-4.0 repository.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
