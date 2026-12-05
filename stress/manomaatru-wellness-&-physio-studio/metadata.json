@@ -1,0 +1,6 @@
+{
+  "name": "ManoMaatru Wellness & Physio Studio",
+  "description": "Clinical-grade prenatal and postpartum yoga, physiotherapy pose coaching, and pelvic floor breathwork.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
